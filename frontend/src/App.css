@@ -1,0 +1,291 @@
+/* Theme Tokens */
+:root {
+  /* Base text colors */
+  --text: #111827;
+  --text-on-primary: #ffffff;
+  --muted-text: #6b7280; /* gray-500 */
+
+  /* Navigation */
+  --nav-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  /* App background */
+  --app-bg: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
+  /* Panels (tabs, dropdowns) */
+  --panel-bg: #ffffffcc;
+  --panel-border: #e5e7eb;
+  --panel-shadow: rgba(0,0,0,0.05);
+
+  /* Tabs */
+  --tab-bg: #ffffff;
+  --tab-text: #374151;
+  --tab-border: #e5e7eb;
+  --tab-hover-bg: #f9fafb;
+  --tab-hover-border: #d1d5db;
+
+  /* Icon/button hovers */
+  --icon-hover-bg: rgba(0,0,0,0.06);
+
+  /* Chips/buttons in nav */
+  --chip-bg: rgba(255, 255, 255, 0.1);
+  --chip-border: rgba(255, 255, 255, 0.2);
+
+  /* Dropdowns / Menus */
+  --dropdown-bg: rgba(255, 255, 255, 0.98);
+  --dropdown-divider: #e2e8f0;
+  --dropdown-link: #1f2937;
+  --dropdown-link-hover-bg: #f7fafc;
+  --menu-bg: var(--panel-bg);
+  --menu-border: var(--panel-border);
+  --menu-shadow: 0 10px 40px rgba(0,0,0,0.15);
+  --badge-dot: #ef4444;
+
+  /* FAB */
+  --fab-bg: radial-gradient(120px 120px at 30% 30%, #7c3aed 0%, #4f46e5 45%, #1e293b 100%);
+  --fab-bg-open: radial-gradient(120px 120px at 30% 30%, #4f46e5 0%, #4338ca 50%, #334155 100%);
+  --fab-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --fab-fg: #ffffff;
+  --fab-fg-open: #f8fafc;
+
+  /* FAB action icon chip backgrounds */
+  --fab-icon-bg: rgba(0, 0, 0, 0.06);
+  --fab-icon-bg-open: rgba(0, 0, 0, 0.12);
+
+  /* Brand / Action buttons */
+  --brand-primary: #6366f1; /* indigo */
+  --brand-primary-hover: #5458e8;
+  --brand-analytics: #0ea5e9; /* sky */
+  --brand-analytics-hover: #0aa0db;
+  --brand-success: #10b981; /* emerald */
+  --brand-success-hover: #0ea371;
+  --brand-danger: #ef4444; /* red-500 */
+  --brand-danger-hover: #dc2626;
+
+  /* Tabs Active */
+  --tab-active-bg: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  --tab-active-text: #3730a3;
+  --tab-active-border: #c7d2fe;
+  --tab-active-ring: rgba(99,102,241,0.15);
+
+  /* Error Banner */
+  --error-bg: linear-gradient(135deg, #fed7d7 0%, #feb2b2 100%);
+  --error-text: #c53030;
+  --error-border: #fc8181;
+  --error-hover: rgba(252, 165, 165, 0.1);
+
+  /* Overlays */
+  --overlay-scrim: rgba(2, 6, 23, 0.55); /* near-black blue with more opacity */
+}
+
+[data-theme="dark"] {
+  /* Base text */
+  --text: #e5e7eb;
+  --text-on-primary: #e5e7eb;
+  --muted-text: #9ca3af; /* gray-400 */
+
+  /* Navigation */
+  --nav-bg: linear-gradient(135deg, #182545 0%, #1f2937 100%); /* blue-black to gray-black */
+  --app-bg: linear-gradient(135deg, #0b1220 0%, #1e293b 100%); /* blue-tinted gray */
+
+  /* Panels (tabs, dropdowns) */
+  --panel-bg: rgba(17, 24, 39, 0.7);
+  --panel-border: rgba(255,255,255,0.12);
+  --panel-shadow: rgba(0,0,0,0.4);
+
+  --tab-bg: rgba(255,255,255,0.06);
+  --tab-text: #e5e7eb;
+  --tab-border: rgba(255,255,255,0.12);
+  --tab-hover-bg: rgba(255,255,255,0.1);
+  --tab-hover-border: rgba(255,255,255,0.2);
+
+  --icon-hover-bg: rgba(255,255,255,0.08);
+
+  --chip-bg: rgba(255, 255, 255, 0.1);
+  --chip-border: rgba(255, 255, 255, 0.2);
+
+  /* FAB (darker blue/grey blend) */
+  --fab-bg: radial-gradient(120px 120px at 30% 30%, #4f46e5 0%, #1e40af 40%, #0b1220 100%);
+  --fab-bg-open: radial-gradient(120px 120px at 30% 30%, #4338ca 0%, #1d4ed8 45%, #0b1220 100%);
+  --fab-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  --fab-fg: #e5e7eb;
+  --fab-fg-open: #93c5fd; /* light blue for contrast */
+
+  /* FAB action icon chip backgrounds (dark) */
+  --fab-icon-bg: rgba(255, 255, 255, 0.08);
+  --fab-icon-bg-open: rgba(59, 130, 246, 0.22); /* blue accent */
+
+  /* Dropdowns / Menus (dark overrides) */
+  --dropdown-bg: rgba(17, 24, 39, 0.9);
+  --dropdown-divider: rgba(255,255,255,0.12);
+  --dropdown-link: #e5e7eb; /* ensure readable text on dark menu */
+  --dropdown-link-hover-bg: rgba(255, 255, 255, 0.06);
+  --menu-bg: var(--panel-bg);
+  --menu-border: var(--panel-border);
+  --menu-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f7fafc;
+  line-height: 1.6;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Global button styles */
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Input styles */
+input {
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+input:disabled {
+  cursor: not-allowed;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Utility classes */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  clip-path: inset(50%);
+}
+
+/* Ensure Bootstrap icons respect inherited color */
+.bi { color: inherit; }
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Print styles */
+@media print {
+  .navigation,
+  .todo-actions,
+  .filter-buttons,
+  .clear-completed-btn {
+    display: none !important;
+  }
+  
+  .todo-app {
+    background: white !important;
+  }
+  
+  .todo-item {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #e2e8f0 !important;
+  }
+}
+
+/* Upcoming single-line styles (Analytics.jsx) */
+.upcoming-line {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f5f7ff;
+  color: #1a1f36;
+  border: 1px solid #e0e7ff;
+}
+
+.upcoming-task {
+  font-weight: 600;
+}
+
+.upcoming-sep {
+  opacity: 0.6;
+}
+
+.upcoming-date {
+  font-weight: 500;
+  color: #3b5bdb;
+}
+
+.upcoming-in {
+  font-size: 0.9em;
+  color: #666;
+}

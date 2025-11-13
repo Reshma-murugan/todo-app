@@ -1,0 +1,44 @@
+.analytics {
+  margin: 12px 0 20px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.card .label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.card .value {
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.card.warning {
+  border-color: #fde68a;
+  background: #fffbeb;
+}
+
+.card.info {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.card.success {
+  border-color: #bbf7d0;
+  background: #ecfdf5;
+}

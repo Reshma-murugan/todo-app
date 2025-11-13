@@ -1,0 +1,182 @@
+.todo-input-container {
+  margin-bottom: 32px;
+}
+
+.todo-form {
+  background: var(--panel-bg);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px var(--panel-shadow);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.todo-form:focus-within {
+  box-shadow: 0 0 0 3px var(--tab-active-ring), 0 8px 30px var(--panel-shadow);
+  transform: translateY(-2px);
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.todo-input {
+  flex: 1;
+  border: none;
+  padding: 16px 20px;
+  font-size: 16px;
+  background: transparent;
+  outline: none;
+  color: var(--text);
+}
+
+.todo-input::placeholder {
+  color: var(--muted-text);
+}
+
+.input-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 8px;
+}
+
+.date-toggle-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  opacity: 0.6;
+}
+
+.date-toggle-btn:hover {
+  opacity: 1;
+  background: var(--icon-hover-bg);
+}
+
+.date-toggle-btn.has-date {
+  opacity: 1;
+  background: var(--icon-hover-bg);
+}
+
+.add-btn {
+  background: var(--brand-primary);
+  color: var(--text-on-primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: var(--brand-primary-hover);
+}
+
+.add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.todo-input:disabled {
+  background-color: transparent;
+  cursor: not-allowed;
+}
+
+.date-toggle-btn:disabled,
+.clear-date-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.date-input:disabled {
+  background-color: transparent;
+  cursor: not-allowed;
+}
+
+.date-picker-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--panel-border);
+  background: var(--panel-bg);
+}
+
+.date-input {
+  flex: 1;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  background: transparent;
+  color: var(--text);
+  transition: border-color 0.2s ease;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px var(--tab-active-ring);
+}
+
+.clear-date-btn {
+  background: var(--brand-danger);
+  color: var(--text-on-primary);
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.clear-date-btn:hover {
+  background: var(--brand-danger-hover);
+  transform: scale(1.1);
+}
+
+.due-date-preview {
+  padding: 8px 20px;
+  background: var(--tab-active-ring);
+  border-top: 1px solid var(--tab-active-border);
+  font-size: 12px;
+  color: var(--brand-primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .todo-input {
+    font-size: 16px; /* Prevent zoom on iOS */
+    padding: 14px 16px;
+  }
+  
+  .input-actions {
+    padding-right: 4px;
+  }
+  
+  .add-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  
+  .date-picker-container {
+    padding: 12px 16px;
+  }
+  
+  .due-date-preview {
+    padding: 8px 16px;
+  }
+}
